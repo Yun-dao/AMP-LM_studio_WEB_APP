@@ -1,0 +1,5 @@
+{
+  "name": "AMP-LM Studio",
+  "description": "A visual configuration and code generation workbench for Protein Language Model (ESM-2) based Antimicrobial Peptide identification.",
+  "requestFramePermissions": []
+}
